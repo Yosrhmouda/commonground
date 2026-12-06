@@ -1,6 +1,6 @@
 # CommonGround
 
-**A cleaner place starts with us.** A global community cleanup platform, implemented with an English Angular UI and a Java Spring Boot API.
+**A cleaner place starts with us.** A global community cleanup platform, implemented with Angular UI and a Java Spring Boot API.
 
 Report a neglected place with several photos or videos. Anyone can organize its cleanup, volunteers can join, and participants can share the result. Country, city and meeting-point fields support worldwide locations. Cleanup schedules use an explicit IANA time zone and are displayed in each visitor's local time.
 
